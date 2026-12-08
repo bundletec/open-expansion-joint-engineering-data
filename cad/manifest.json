@@ -1,0 +1,438 @@
+{
+  "schema": "bundletec.open_cad_manifest.v1",
+  "license": "CC-BY-4.0",
+  "modelCount": 10,
+  "generatedAt": "2026-12-08T06:05:05.041Z",
+  "models": [
+    {
+      "slug": "fantec-dn800",
+      "category": "fabric-series",
+      "title": "BundleTec FanTec™ DN800 Uninsulated Fabric Expansion Joint (U-Type Flanged)",
+      "canonicalUrl": "https://www.bundletec.com/en/fantec",
+      "geometryAudit": {
+        "unitsCad": "mm",
+        "unitsGlb": "m",
+        "brepValid": true,
+        "pairwiseClashMm3": 0,
+        "bodyCount": 8,
+        "pairsChecked": 10,
+        "totalVolumeMm3": 19994615.95,
+        "boundingBoxMm": {
+          "x": 271,
+          "y": 921.2,
+          "z": 921.2
+        },
+        "stlTriangleCount": 66356,
+        "glbTriangleCount": 49772,
+        "glbMaterialCount": 4
+      },
+      "files": {
+        "step": {
+          "filename": "fantec-dn800.step",
+          "format": "ISO 10303-21 STEP AP242",
+          "bytes": 1631734,
+          "sha256": "e3ddae88110367fc77e127488c633ec2f2462f54ce92d0ad3c01e16ed1a55eb1"
+        },
+        "stl": {
+          "filename": "fantec-dn800.stl",
+          "format": "Binary STL",
+          "bytes": 3317884,
+          "sha256": "32d7c32780d446aa6e48167f83379762dfa28e239a760b7b89a6bfe89502f0fb"
+        },
+        "glb": {
+          "filename": "fantec-dn800.glb",
+          "format": "Binary glTF 2.0 (PBR)",
+          "bytes": 1493104,
+          "sha256": "6ab7beed6b8f31c48b78f85773a591c32b82de153b56424d22689088c1f26865"
+        }
+      }
+    },
+    {
+      "slug": "chemtec-dn1000-ptfe",
+      "category": "fabric-series",
+      "title": "BundleTec ChemTec™ DN1000 Pure Sintered PTFE Fabric Expansion Joint",
+      "canonicalUrl": "https://www.bundletec.com/en/chemtec",
+      "geometryAudit": {
+        "unitsCad": "mm",
+        "unitsGlb": "m",
+        "brepValid": true,
+        "pairwiseClashMm3": 0,
+        "bodyCount": 13,
+        "pairsChecked": 18,
+        "totalVolumeMm3": 24993341.98,
+        "boundingBoxMm": {
+          "x": 295.4,
+          "y": 1141.2,
+          "z": 1181.2
+        },
+        "stlTriangleCount": 68492,
+        "glbTriangleCount": 51426,
+        "glbMaterialCount": 6
+      },
+      "files": {
+        "step": {
+          "filename": "chemtec-dn1000-ptfe.step",
+          "format": "ISO 10303-21 STEP AP242",
+          "bytes": 1829746,
+          "sha256": "001dea6b1168290f5c734a3b00a880fa9f909bb7b2c1c01dcf45f09c862d9fc0"
+        },
+        "stl": {
+          "filename": "chemtec-dn1000-ptfe.stl",
+          "format": "Binary STL",
+          "bytes": 3424684,
+          "sha256": "14ee3bc43326724b2c59bd449c93b17e3d6ed6a1732d61f7ae60668ca660bf92"
+        },
+        "glb": {
+          "filename": "chemtec-dn1000-ptfe.glb",
+          "format": "Binary glTF 2.0 (PBR)",
+          "bytes": 1548736,
+          "sha256": "32de4e1653c2e3f213f8f463d883d4ae148ea568d2fe51a7f7a6b35628ec3921"
+        }
+      }
+    },
+    {
+      "slug": "armintec-dn1000-abrasion",
+      "category": "fabric-series",
+      "title": "BundleTec ArminTec™ DN1000 Insulated Abrasion-Resistant Fabric Expansion Joint",
+      "canonicalUrl": "https://www.bundletec.com/en/armintec",
+      "geometryAudit": {
+        "unitsCad": "mm",
+        "unitsGlb": "m",
+        "brepValid": true,
+        "pairwiseClashMm3": 0,
+        "bodyCount": 18,
+        "pairsChecked": 69,
+        "totalVolumeMm3": 184690865,
+        "boundingBoxMm": {
+          "x": 538,
+          "y": 1477.3,
+          "z": 1506.6
+        },
+        "stlTriangleCount": 92544,
+        "glbTriangleCount": 66152,
+        "glbMaterialCount": 7
+      },
+      "files": {
+        "step": {
+          "filename": "armintec-dn1000-abrasion.step",
+          "format": "ISO 10303-21 STEP AP242",
+          "bytes": 9732422,
+          "sha256": "d60120d9064f67d065754dca30fc91025379965c29ad71ec97d5328ef4c08828"
+        },
+        "stl": {
+          "filename": "armintec-dn1000-abrasion.stl",
+          "format": "Binary STL",
+          "bytes": 4627284,
+          "sha256": "720eed20848e687f08550b036b3b3ed13f4679a54dc9512c9b707bdbec3c2e04"
+        },
+        "glb": {
+          "filename": "armintec-dn1000-abrasion.glb",
+          "format": "Binary glTF 2.0 (PBR)",
+          "bytes": 1992832,
+          "sha256": "9d21f39e6a5e15ef5b67566c7ce52be1f55e752c368a396e09720e8182527bc4"
+        }
+      }
+    },
+    {
+      "slug": "fluetec-1200x800-rect",
+      "category": "fabric-series",
+      "title": "BundleTec FlueTec™ 1200×800 mm Rectangular High-Temperature Flue Gas Expansion Joint",
+      "canonicalUrl": "https://www.bundletec.com/en/fluetec",
+      "geometryAudit": {
+        "unitsCad": "mm",
+        "unitsGlb": "m",
+        "brepValid": true,
+        "pairwiseClashMm3": 0,
+        "bodyCount": 47,
+        "pairsChecked": 394,
+        "totalVolumeMm3": 333310561.5,
+        "boundingBoxMm": {
+          "x": 538,
+          "y": 2038.3,
+          "z": 1614.3
+        },
+        "stlTriangleCount": 90604,
+        "glbTriangleCount": 64120,
+        "glbMaterialCount": 9
+      },
+      "files": {
+        "step": {
+          "filename": "fluetec-1200x800-rect.step",
+          "format": "ISO 10303-21 STEP AP242",
+          "bytes": 6278085,
+          "sha256": "979c1665534bb54eb59883b8b4dbe2cb6a4ba753ca14b29dc94dda44a8618899"
+        },
+        "stl": {
+          "filename": "fluetec-1200x800-rect.stl",
+          "format": "Binary STL",
+          "bytes": 4530284,
+          "sha256": "2db312a62cd304fe11d8ad82c87b35804d797970307eb29f16644445627572a3"
+        },
+        "glb": {
+          "filename": "fluetec-1200x800-rect.glb",
+          "format": "Binary glTF 2.0 (PBR)",
+          "bytes": 2006488,
+          "sha256": "9c28084c1be43592c22efddb90fb694481cdd9fcfd4c35e29282e43d02a0462d"
+        }
+      }
+    },
+    {
+      "slug": "gttec-1500x1000-turbine",
+      "category": "fabric-series",
+      "title": "BundleTec GtTec™ 1500×1000 mm Gas Turbine Exhaust Fabric Expansion Joint (1000°C)",
+      "canonicalUrl": "https://www.bundletec.com/en/gttec",
+      "geometryAudit": {
+        "unitsCad": "mm",
+        "unitsGlb": "m",
+        "brepValid": true,
+        "pairwiseClashMm3": 0,
+        "bodyCount": 45,
+        "pairsChecked": 393,
+        "totalVolumeMm3": 520779272.78,
+        "boundingBoxMm": {
+          "x": 612,
+          "y": 2418.3,
+          "z": 1894.3
+        },
+        "stlTriangleCount": 104352,
+        "glbTriangleCount": 74728,
+        "glbMaterialCount": 8
+      },
+      "files": {
+        "step": {
+          "filename": "gttec-1500x1000-turbine.step",
+          "format": "ISO 10303-21 STEP AP242",
+          "bytes": 6679838,
+          "sha256": "b8ff6652bc22cae54e14980734aab9d36384615fdfa4b71560d2ee6179722013"
+        },
+        "stl": {
+          "filename": "gttec-1500x1000-turbine.stl",
+          "format": "Binary STL",
+          "bytes": 5217684,
+          "sha256": "513b6539f5c6189e307ba9329a701e35eab39fc082a90339b5e74cc528c87605"
+        },
+        "glb": {
+          "filename": "gttec-1500x1000-turbine.glb",
+          "format": "Binary glTF 2.0 (PBR)",
+          "bytes": 2320680,
+          "sha256": "8f1f585b4f18cecb25f5b918751ca89ebefc8a49da83257be3252047453a3a23"
+        }
+      }
+    },
+    {
+      "slug": "cyclepro-circular-tied",
+      "category": "bundlesim-showcase",
+      "title": "BundleSim™ CyclePro™ DN600 Tied Universal Metallic Expansion Joint (EJMA / EN 14917)",
+      "canonicalUrl": "https://www.bundletec.com/en/cyclepro",
+      "geometryAudit": {
+        "unitsCad": "mm",
+        "unitsGlb": "m",
+        "brepValid": true,
+        "pairwiseClashMm3": 0,
+        "bodyCount": 47,
+        "pairsChecked": 62,
+        "totalVolumeMm3": 49003012.31,
+        "boundingBoxMm": {
+          "x": 852,
+          "y": 960,
+          "z": 960
+        },
+        "stlTriangleCount": 312896,
+        "glbTriangleCount": 144620,
+        "glbMaterialCount": 5
+      },
+      "files": {
+        "step": {
+          "filename": "cyclepro-circular-tied.step",
+          "format": "ISO 10303-21 STEP AP242",
+          "bytes": 1465689,
+          "sha256": "683e0135c5bfb76089cadb21dc859a99c74e5713f7a283d5487c574022db9c56"
+        },
+        "stl": {
+          "filename": "cyclepro-circular-tied.stl",
+          "format": "Binary STL",
+          "bytes": 15644884,
+          "sha256": "47530b31afc4b8b5f675824f72d72fd67ff92eab32c95241c8bbb8a89a7ac3f4"
+        },
+        "glb": {
+          "filename": "cyclepro-circular-tied.glb",
+          "format": "Binary glTF 2.0 (PBR)",
+          "bytes": 3071708,
+          "sha256": "bf9f7f9eae9f66eedc3737f141c58f566634e815c3cc9757614b81c955b2342a"
+        }
+      }
+    },
+    {
+      "slug": "cyclepro-rectangular-camera",
+      "category": "bundlesim-showcase",
+      "title": "BundleSim™ CyclePro™ 1200×800 mm Rectangular Metal Bellows (Camera Corner 3D)",
+      "canonicalUrl": "https://www.bundletec.com/en/cyclepro",
+      "geometryAudit": {
+        "unitsCad": "mm",
+        "unitsGlb": "m",
+        "brepValid": true,
+        "pairwiseClashMm3": 0,
+        "bodyCount": 25,
+        "pairsChecked": 16,
+        "totalVolumeMm3": 20826860.57,
+        "boundingBoxMm": {
+          "x": 417.4,
+          "y": 1556,
+          "z": 1000
+        },
+        "stlTriangleCount": 13000,
+        "glbTriangleCount": 14920,
+        "glbMaterialCount": 3
+      },
+      "files": {
+        "step": {
+          "filename": "cyclepro-rectangular-camera.step",
+          "format": "ISO 10303-21 STEP AP242",
+          "bytes": 2463858,
+          "sha256": "57d2c9faf1c701a6a44e44e188c8e6f1577ca34216bd0f1ee053b938464048e9"
+        },
+        "stl": {
+          "filename": "cyclepro-rectangular-camera.stl",
+          "format": "Binary STL",
+          "bytes": 650084,
+          "sha256": "54266ef2bf66c9daca7b11ff1addea0b1ee188b8360cfd017472bcd7176dac0a"
+        },
+        "glb": {
+          "filename": "cyclepro-rectangular-camera.glb",
+          "format": "Binary glTF 2.0 (PBR)",
+          "bytes": 490732,
+          "sha256": "32a83017b7851f3a1a3eb88bed1e0455ca9f8242416fbe658025826acb2b39fc"
+        }
+      }
+    },
+    {
+      "slug": "hydrotest-upn-blind-flange",
+      "category": "bundlesim-showcase",
+      "title": "BundleSim™ Hydrotest 3B DN1600 UPN-Rib-Stiffened Blind Flange (PN10 · 10 bar)",
+      "canonicalUrl": "https://www.bundletec.com/en/cyclepro",
+      "geometryAudit": {
+        "unitsCad": "mm",
+        "unitsGlb": "m",
+        "brepValid": true,
+        "pairwiseClashMm3": 0,
+        "bodyCount": 18,
+        "pairsChecked": 0,
+        "totalVolumeMm3": 101601516.15,
+        "boundingBoxMm": {
+          "x": 1915,
+          "y": 1915,
+          "z": 307.1
+        },
+        "stlTriangleCount": 12980,
+        "glbTriangleCount": 10448,
+        "glbMaterialCount": 5
+      },
+      "files": {
+        "step": {
+          "filename": "hydrotest-upn-blind-flange.step",
+          "format": "ISO 10303-21 STEP AP242",
+          "bytes": 778048,
+          "sha256": "b8427ee6dbc5c8b8c4ac97cd1b947263a2ab4acde2101160bf91fcd7817704ab"
+        },
+        "stl": {
+          "filename": "hydrotest-upn-blind-flange.stl",
+          "format": "Binary STL",
+          "bytes": 649084,
+          "sha256": "866e6c253f2e048cfcef8d07f076139688808b1fc90f867fd3b55dfb61376f6c"
+        },
+        "glb": {
+          "filename": "hydrotest-upn-blind-flange.glb",
+          "format": "Binary glTF 2.0 (PBR)",
+          "bytes": 332720,
+          "sha256": "ea709b8fbd0378747be4bec13cfccd06c2ba3db594727c782fe17f8b0e80ff44"
+        }
+      }
+    },
+    {
+      "slug": "rubberpro-eccentric-reducer",
+      "category": "bundlesim-showcase",
+      "title": "BundleSim™ RubberPro™ DN400×250 Eccentric Reducer Elastomeric Expansion Joint",
+      "canonicalUrl": "https://www.bundletec.com/en/rubberpro",
+      "geometryAudit": {
+        "unitsCad": "mm",
+        "unitsGlb": "m",
+        "brepValid": true,
+        "pairwiseClashMm3": 0,
+        "bodyCount": 93,
+        "pairsChecked": 257,
+        "totalVolumeMm3": 19159603.4,
+        "boundingBoxMm": {
+          "x": 416,
+          "y": 666.4,
+          "z": 667.2
+        },
+        "stlTriangleCount": 64530,
+        "glbTriangleCount": 50048,
+        "glbMaterialCount": 8
+      },
+      "files": {
+        "step": {
+          "filename": "rubberpro-eccentric-reducer.step",
+          "format": "ISO 10303-21 STEP AP242",
+          "bytes": 3476468,
+          "sha256": "3d753604c4202dc77ac2377b517abc1bfe1a9a1222fb84f6341d0c1e028fcb77"
+        },
+        "stl": {
+          "filename": "rubberpro-eccentric-reducer.stl",
+          "format": "Binary STL",
+          "bytes": 3226584,
+          "sha256": "fe8fcc0192a2f4f12830f9ac0343a38e18270a9d721f5990fdeaf68e12d163fc"
+        },
+        "glb": {
+          "filename": "rubberpro-eccentric-reducer.glb",
+          "format": "Binary glTF 2.0 (PBR)",
+          "bytes": 1594484,
+          "sha256": "2f8ae9ffe7c28570b907e95be95d04bfbfaf986805b171b3f577d3298769e78d"
+        }
+      }
+    },
+    {
+      "slug": "hosepro-iso10380-90deg",
+      "category": "bundlesim-showcase",
+      "title": "BundleSim™ HosePro™ DN80 90° Bent Corrugated Metal Hose Assembly (ISO 10380:2012)",
+      "canonicalUrl": "https://www.bundletec.com/en/hosepro",
+      "geometryAudit": {
+        "unitsCad": "mm",
+        "unitsGlb": "m",
+        "brepValid": true,
+        "pairwiseClashMm3": 0,
+        "bodyCount": 17,
+        "pairsChecked": 21,
+        "totalVolumeMm3": 3901359.59,
+        "boundingBoxMm": {
+          "x": 807.7,
+          "y": 807.7,
+          "z": 200
+        },
+        "stlTriangleCount": 52132,
+        "glbTriangleCount": 38032,
+        "glbMaterialCount": 4
+      },
+      "files": {
+        "step": {
+          "filename": "hosepro-iso10380-90deg.step",
+          "format": "ISO 10303-21 STEP AP242",
+          "bytes": 1065505,
+          "sha256": "fcb8cc371f4c219b49a3f2120084922d41cf2c57ec52bff8b7558be056a37a59"
+        },
+        "stl": {
+          "filename": "hosepro-iso10380-90deg.stl",
+          "format": "Binary STL",
+          "bytes": 2606684,
+          "sha256": "b12ce164a70d5ffe51285b79a9e4cc2a873cbce38b197a8163dd3428c77fc6fd"
+        },
+        "glb": {
+          "filename": "hosepro-iso10380-90deg.glb",
+          "format": "Binary glTF 2.0 (PBR)",
+          "bytes": 1070756,
+          "sha256": "04080aab2de05ee593c1c989d338bc02b8f4ab0d2f25e7d4371386281c8b890e"
+        }
+      }
+    }
+  ]
+}

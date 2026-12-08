@@ -1,0 +1,5 @@
+bolt_size,soft_belt_nm,standard_multi_ply_nm,heavy_frame_mos2_with_stops_nm,torque_ft_lb,min_clamping_bar_mm,max_bolt_pitch_mm,retorque_24h_mandatory
+"M10 (3/8"")",20–25,25–30,,18–22,40 × 10,90,true
+"M12 (1/2"")",35–40,40–50,,30–37,50 × 10,100,true
+"M16 (5/8"")",60–70,70–85,85–100,52–63,60 × 12,100,true
+"M20 (3/4"")",95–110 (with stops),120–140,120–140,88–103,70 × 15,100,true

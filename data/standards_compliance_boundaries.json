@@ -1,0 +1,110 @@
+{
+  "schema": "bundletec.standards_compliance_boundaries.v1",
+  "publisher": {
+    "brand": "BundleTec",
+    "legalName": "BundleTec Endüstriyel Ürünler Makina Sanayi ve Ticaret Limited Şirketi",
+    "author": "Nayri Akbuğa",
+    "headquarters": "Karlıbayır Mah. Bayrak Cd. No: 134D & 132C, 34275 Arnavutköy / İstanbul, Türkiye",
+    "manufacturingScope": "Fabric (non-metallic) expansion joints and integrated internal flow/insulation hardware ONLY",
+    "website": "https://www.bundletec.com"
+  },
+  "license": "CC-BY-4.0",
+  "managementSystems": {
+    "iafAccreditedTriad": [
+      "ISO 9001:2015",
+      "ISO 14001:2015",
+      "ISO 45001:2018"
+    ],
+    "customerSatisfactionGuideline": "ISO 10002:2018 (AQC Registrars — customer satisfaction management guideline)",
+    "iso3834Policy": "Welding quality procedures are aligned with EN ISO 3834 guidelines (WPS/WPQR); BundleTec does not claim a standalone accredited ISO 3834 certificate."
+  },
+  "pressureEquipmentAndAtexPolicy": "Non-metallic fabric expansion joints operating at ≤ 0.5 bar (±0.35 bar max) fall outside EU PED 2014/68/EU scope and MUST NOT carry generic PED CE marking. ATEX 2014/34/EU conformity follows Category 3G/3D Annex VIII internal production control and Category 2G/2D (Zone 1/21) project-specific Technical File deposit with an EU Notified Body per Art. 13(1)(b)(ii); Gas Group IIC (H₂) requires IEC/TS 60079-32-1 ≤4 cm² full-stack dissipative continuity and toxic CO/H₂S lines require Helium QA / double-membrane or welded metallic bellows.",
+  "standards": {
+    "ralGz719": {
+      "edition": "March 2017",
+      "issuer": "Gütegemeinschaft Weichstoff-Kompensatoren e.V.",
+      "officialCategories": [
+        "Single-Layer (Einlagig)",
+        "Multi-Layer (Mehrlagig)"
+      ],
+      "officialTests": [
+        "EN 1593 Nekal® bubble/foam gas-tightness test at ≥50 hPa (50 mbar)",
+        "DIN 53508 accelerated elastomer thermal aging",
+        "ISO 132 De Mattia flex-cracking fatigue",
+        "DIN EN ISO 13934-1 strip tensile test (≥4,000 N/50 mm on reinforced composite scrim)"
+      ],
+      "heliumQaNote": "Helium mass-spectrometer leak verification (Q ≤ 1.0×10⁻³ mbar·l/(s·m)) is BundleTec's optional extended internal QA protocol, NOT part of baseline RAL-GZ 719."
+    },
+    "fsaDsj": {
+      "fsaDsj401Scope": "Specification for High-Temperature and Acid-Resistant Terpolymer Fluoroelastomer (FKM) materials.",
+      "handbookScope": "FSA Non-Metallic Expansion Joint Technical Handbook (Chapters 3, 4 & 5) covers general belt materials, clamping bars (≥10 mm thickness, edge R ≥ 3 mm), bolt spacing (≤100 mm), bolt torques, and 10–12% bulging slack."
+    },
+    "en14917": {
+      "validEditions": [
+        "EN 14917:2009+A1:2012",
+        "EN 14917:2021"
+      ]
+    },
+    "iso13732_1": {
+      "outerSkinTouchLimitC": 60,
+      "appliesTo": "Insulated multi-layer high-temperature fabric expansion joints (FlueTec™, GtTec™, insulated ArminTec™)"
+    },
+    "acidDewPointCorrelations": {
+      "equations": [
+        "Verhoff-Banchero (1974)",
+        "P. Müller (1959)",
+        "Kiang HCl correlation"
+      ]
+    },
+    "asmeViiiAppendix26": {
+      "maxPlyThicknessMm": 5,
+      "maxPlies": 5,
+      "ruleNote": "ASME VIII-1 Mandatory Appendix 26-1(b) caps each individual ply thickness ep ≤ 5.0 mm (0.20 in.) and np ≤ 5 (NOT combined np·ep ≤ 5 mm); Kg is the weld/fatigue factor (≥1.0) distinct from E0/ET elastic modulus ratio.",
+      "hrsgAcousticAttenuationDb": "18–25 dB local joint shell breakout attenuation (not 40–55 dB)"
+    },
+    "anchorForcePhysics": "Fabric belt spring stiffness is negligible (~10–50 N/m perimeter vs 500–5,000 N/mm for metal bellows), eliminating thermal spring reaction; structural anchors still react full internal pressure thrust F_p = P × A.",
+    "flangeCoolingFinsThermalCode": "ISO 12241 / ASTM C680 (NOT building code ISO 10211)"
+  },
+  "lInstMovementReferenceMatrix": [
+    {
+      "lInstMm": 150,
+      "maxAxialCompMm": 45,
+      "maxAxialExtMm": 15,
+      "maxLateralMm": 22,
+      "maxAngularDeg": 5,
+      "typicalGeometry": "U-Type or Compact Flat Belt"
+    },
+    {
+      "lInstMm": 200,
+      "maxAxialCompMm": 60,
+      "maxAxialExtMm": 20,
+      "maxLateralMm": 30,
+      "maxAngularDeg": 5,
+      "typicalGeometry": "U-Type / Standard Flat Belt"
+    },
+    {
+      "lInstMm": 250,
+      "maxAxialCompMm": 75,
+      "maxAxialExtMm": 25,
+      "maxLateralMm": 38,
+      "maxAngularDeg": 5,
+      "typicalGeometry": "Standard Flat Belt / Insulated"
+    },
+    {
+      "lInstMm": 300,
+      "maxAxialCompMm": 90,
+      "maxAxialExtMm": 30,
+      "maxLateralMm": 45,
+      "maxAngularDeg": 5,
+      "typicalGeometry": "High-Temp Multi-Layer Bolster"
+    },
+    {
+      "lInstMm": 400,
+      "maxAxialCompMm": 120,
+      "maxAxialExtMm": 40,
+      "maxLateralMm": 60,
+      "maxAngularDeg": 5,
+      "typicalGeometry": "Large Multi-Axial Power / HRSG"
+    }
+  ]
+}

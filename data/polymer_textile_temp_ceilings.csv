@@ -1,0 +1,18 @@
+material_id,class,en_number,min_temp_c,continuous_max_c,peak_temp_c,classification_or_melt_c,pren_range,reach_compliant,standard,notes
+epdm,polymer_or_textile,,-40,135,150,,,,,"Hot water, ozone, ambient air; swells in mineral oil/hydrocarbons."
+fkm_viton,polymer_or_textile,,-20,204,230,,,,FSA-DSJ-401,"Terpolymer fluoroelastomer; acids, hydrocarbons, flue gas mist."
+silicone_vmq,polymer_or_textile,,-35,240,260,,,,,Up to +250°C intermittent fan duty; degrades in liquid H2SO4/strong acids.
+ptfe_sintered,polymer_or_textile,,-40,260,300,327,,,,"pH 0–14 zero-porosity barrier. Structural tensile ≥4,000 N/50 mm requires reinforced woven E-glass/aramid carrier scrim."
+eglass_needlemat,polymer_or_textile,,-50,550,600,,,,,
+cms_bio_blanket,polymer_or_textile,,,1000,,1200,,true,,Low bio-persistence Calcium-Magnesium-Silicate fiber (128–160 kg/m³).
+high_silica_inconel625,polymer_or_textile,,,1000,1050,,,,,>96% SiO2 reinforced with Inconel 625 (2.4856) wire.
+hardox_400_500,metallurgy,,,250,,,,,,SSAB Hardox 400/500 tempers and loses wear hardness above 250°C.
+carbon_steel,metallurgy,ASTM A36 / S235JR / S355J2+N,,400,,,,,,
+aisi_304,metallurgy,1.4301,,550,,,,,,
+aisi_316l,metallurgy,1.4404,,550,,,24–26,,,
+aisi_316ti,metallurgy,1.4571,,550,,,24–25.5,,,PREN is ~24–25.5 (NOT >32). Use 904L / 2205 Duplex / 254 SMO / Hastelloy C-276 for PREN > 32.
+aisi_309_1_4828,metallurgy,1.4828,,850,,,,,,
+aisi_310s,metallurgy,1.4845,,900,,,,,,Werkstoffnummer 1.4845 (X8CrNi25-21). Dynamic high-velocity exhaust flow liners are rated <=850-900°C continuous; 900-1050°C service requires Alloy 625 / Alloy 600 / refractory-lined sleeves.
+alloy_904l,metallurgy,1.4539,,,,,34–36,,,
+hastelloy_c276,metallurgy,2.4819,,,,,65–69,,,
+inconel_625,metallurgy,2.4856,,1050,,,,,,

@@ -1,0 +1,50 @@
+{
+  "schema": "bundletec.fsa_bolt_torque_matrix.v1",
+  "source": "FSA Non-Metallic Expansion Joint Technical Handbook (Chapters 4 & 5) & BundleTec Field Installation Standard",
+  "tighteningSequence": "3-pass cross-star tightening sequence (30% → 60% → 100%) + mandatory 24-hour hot retorque after first full thermal cycle",
+  "compressionLimiterRule": "For soft virgin PTFE / unreinforced elastomer belts, use steel compression-limiter spacers or limit to Soft Belt column to prevent membrane extrusion/crushing.",
+  "stainlessAntiSeizeRule": "For A4-70 / AISI 316 / Alloy C-276 stainless fasteners, apply nickel anti-seize and reduce dry Grade 8.8 torque by 20–25% to prevent thread galling.",
+  "license": "CC-BY-4.0",
+  "records": [
+    {
+      "bolt_size": "M10 (3/8\")",
+      "soft_belt_nm": "20–25",
+      "standard_multi_ply_nm": "25–30",
+      "heavy_frame_mos2_with_stops_nm": null,
+      "torque_ft_lb": "18–22",
+      "min_clamping_bar_mm": "40 × 10",
+      "max_bolt_pitch_mm": 90,
+      "retorque_24h_mandatory": true
+    },
+    {
+      "bolt_size": "M12 (1/2\")",
+      "soft_belt_nm": "35–40",
+      "standard_multi_ply_nm": "40–50",
+      "heavy_frame_mos2_with_stops_nm": null,
+      "torque_ft_lb": "30–37",
+      "min_clamping_bar_mm": "50 × 10",
+      "max_bolt_pitch_mm": 100,
+      "retorque_24h_mandatory": true
+    },
+    {
+      "bolt_size": "M16 (5/8\")",
+      "soft_belt_nm": "60–70",
+      "standard_multi_ply_nm": "70–85",
+      "heavy_frame_mos2_with_stops_nm": "85–100",
+      "torque_ft_lb": "52–63",
+      "min_clamping_bar_mm": "60 × 12",
+      "max_bolt_pitch_mm": 100,
+      "retorque_24h_mandatory": true
+    },
+    {
+      "bolt_size": "M20 (3/4\")",
+      "soft_belt_nm": "95–110 (with stops)",
+      "standard_multi_ply_nm": "120–140",
+      "heavy_frame_mos2_with_stops_nm": "120–140",
+      "torque_ft_lb": "88–103",
+      "min_clamping_bar_mm": "70 × 15",
+      "max_bolt_pitch_mm": 100,
+      "retorque_24h_mandatory": true
+    }
+  ]
+}
