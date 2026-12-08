@@ -4,6 +4,17 @@ type: dataset
 title: "BundleTec Open Expansion Joint Engineering Reference Data and 3D CAD Pack"
 version: "1.0.0"
 date-released: "2026-12-08"
+doi: "10.5281/zenodo.24970402"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24970402"
+    description: "CERN Zenodo Concept DOI (always resolves to latest version)"
+  - type: doi
+    value: "10.5281/zenodo.24970403"
+    description: "CERN Zenodo v1.0.0 Archival Version DOI"
+  - type: url
+    value: "https://zenodo.org/records/24970403"
+    description: "CERN Zenodo v1.0.0 Archival Record"
 license: CC-BY-4.0
 url: "https://www.bundletec.com/en/documentation"
 repository-code: "https://github.com/bundletec/open-expansion-joint-engineering-data"
