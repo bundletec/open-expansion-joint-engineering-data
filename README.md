@@ -1,10 +1,12 @@
 # Open Expansion Joint Engineering Reference Data & 3D CAD Models
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24970402.svg)](https://doi.org/10.5281/zenodo.24970402)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-0369a1.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Format: CSV | JSON | STEP AP242 | STL | GLB](https://img.shields.io/badge/Formats-CSV%20%7C%20JSON%20%7C%20STEP%20AP242%20%7C%20STL%20%7C%20GLB-0284c7.svg)](#repository-structure)
 
 **Published by:** [BundleTec Industrial Products Ltd.](https://www.bundletec.com/en/) (*BundleTec Endüstriyel Ürünler Makina Sanayi ve Ticaret Limited Şirketi*, Arnavutköy / İstanbul, Türkiye — 30 years of fabric expansion joint manufacturing heritage since 1996)
-**Technical Lead & Author:** [Nayri Akbuğa](https://www.bundletec.com/en/author-nayri-akbuga) (Managing Director & Technical Author)
+**Technical Lead & Author:** [Nayri Akbuğa](https://www.bundletec.com/en/author-nayri-akbuga) ([ORCID: 0009-0004-4324-7000](https://orcid.org/0009-0004-4324-7000)) — Managing Director & Technical Author
+**Permanent Archival DOI (CERN Zenodo):** [https://doi.org/10.5281/zenodo.24970402](https://doi.org/10.5281/zenodo.24970402) (v1.0.0 Record: [https://zenodo.org/records/24970403](https://zenodo.org/records/24970403))
 **Interactive Engineering Platform:** [BundleSim™ Engineering Suite](https://www.bundletec.com/en/fabricsim) (`FabricSim™`, `CyclePro™`, `RubberPro™`, `HosePro™`)
 
 ---
@@ -99,15 +101,19 @@ For custom project calculations and downloadable project dossiers, use the inter
 
 This dataset and all included 3D CAD models are licensed under **Creative Commons Attribution 4.0 International (CC-BY-4.0)** — see [`LICENSE`](./LICENSE).
 
-Please cite this dataset using [`CITATION.cff`](./CITATION.cff):
+- **CERN Zenodo Concept DOI (always resolves to latest version):** [https://doi.org/10.5281/zenodo.24970402](https://doi.org/10.5281/zenodo.24970402)
+- **Version 1.0.0 Archival Record (CERN Zenodo):** [https://zenodo.org/records/24970403](https://zenodo.org/records/24970403) (`https://doi.org/10.5281/zenodo.24970403`)
+
+Please cite this dataset using [`CITATION.cff`](./CITATION.cff) or the BibTeX record below:
 
 ```bibtex
 @dataset{akbuga_2026_bundletec_open_ej_data,
   author       = {Akbuğa, Nayri},
   title        = {BundleTec Open Expansion Joint Engineering Reference Data and 3D CAD Pack},
   year         = 2026,
-  publisher    = {BundleTec Industrial Products Ltd.},
+  publisher    = {Zenodo / BundleTec Industrial Products Ltd.},
   version      = {1.0.0},
-  url          = {https://www.bundletec.com/en/documentation}
+  doi          = {10.5281/zenodo.24970402},
+  url          = {https://zenodo.org/records/24970403}
 }
 ```
